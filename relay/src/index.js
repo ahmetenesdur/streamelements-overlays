@@ -27,7 +27,7 @@ const RELAY_TOKEN = process.env.RELAY_TOKEN || '';
 
 // Kick's public Pusher app (same one kick.com uses in the browser).
 const KICK_PUSHER_URL =
-  'wss://ws-us2.pusher.com/app/32cbd69e4b950bf97679?protocol=7&client=js&version=8.4.0-rc2&flash=false';
+  'wss://ws-us2.pusher.com/app/34bf7a0ff419a2a775b9?protocol=7&client=js&version=8.4.0-rc2&flash=false';
 
 const BROWSERish = {
   'User-Agent':
